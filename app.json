@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "IT Divulgações",
+    "slug": "itdivulgacoes",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0a0a0f",
+    "splash": {
+      "backgroundColor": "#0a0a0f",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.itdivulgacoes.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0f"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.itdivulgacoes.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Para reprodução de áudio.",
+        "UIBackgroundModes": ["audio", "fetch", "remote-notification"]
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#ff6b00",
+          "sounds": []
+        }
+      ],
+      "expo-av",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permitir acesso para salvar músicas.",
+          "savePhotosPermission": "Permitir salvar músicas.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "scheme": "itdivulgacoes"
+  }
+}
